@@ -4,18 +4,19 @@
 
 ## Current JAHA submission archive
 
-The complete statistically reconciled and editor-refined archive for the current manuscript is
-[`sweetened-beverages-af-mr-code-v6.2.0.zip`](sweetened-beverages-af-mr-code-v6.2.0.zip).
+The complete final, reviewed and three-round-verified archive for the current manuscript is attached to the
+[v6.2.1 release](https://github.com/caozezhong1996/sweetened-beverages-af-mr-code/releases/tag/v6.2.1)
+as `sweetened-beverages-af-mr-code-v6.2.1.zip`.
 See [`CURRENT_ARCHIVE.md`](CURRENT_ARCHIVE.md) for its contents and
-[`RELEASE_NOTES.md`](RELEASE_NOTES.md) for the v6.2.0 release summary.
+[`RELEASE_NOTES.md`](RELEASE_NOTES.md) for the v6.2.1 release summary.
 The archive contains current analysis code, harmonized per-variant data,
 submission files, figures, result tables and verification outputs.
 Its SHA256 checksum is recorded in [`SHA256SUMS.txt`](SHA256SUMS.txt).
 
-Analysis and manuscript-build code for:
+Original analysis and manuscript-build code for:
 
 > **Sweetened Beverage Consumption and Risk of Atrial Fibrillation: A Two-Sample and Multivariable Mendelian Randomization Study With Cross-Ancestry Replication**
-> Manuscript v4.5.6 (formatted for the *European Journal of Preventive Cardiology*), 27 August 2026.
+> Manuscript v4.5.6 (formatted for the *European Journal of Preventive Cardiology*), 27 August 2026, is retained below for provenance.
 
 ## Overview
 
@@ -116,3 +117,12 @@ Cao Z, Chen R. sweetened-beverages-af-mr-code: analysis code for "Sweetened Beve
 - v5.2.3 (2026-10-18, pre-submission final review): US spelling unified for JAHA (AHA journal convention) — 34 manuscript + 3 cover-letter + 7 supplement British spellings replaced 1:1 (behaviour/analysed/modelled/towards/centred/harbouring/aetiology/ischaemic/ageing/millilitre/colour); word counts and all 121 KEY strings unchanged. Patch: python/patch_v523_spelling.py.
 
 - v5.2.4 (2026-10-18, external 3-reviewer report adoption): abstract "not robust" list parallelized + weak-conditional-instrument qualifier on the BMI attenuation item (R1-M1/R3-1, funded by abstract trims, 249 words); Table S16 note flags mediated proportion as not estimable (R1-M2); HR 3.51 flagged as interaction estimate (R2-m1); "no exception" referent, entails->involves, estimand active-voice, "its weight remains" clarified, objective (iv) recast, Table 2 footnote phrasing (R3-2..7). Declined with reasons: R2-m2, R1-M3/M4, R3-8 (stale; no "likewise" in highlights), full estimand gloss. Body 5997; all checks pass. Patch: python/patch_v524_review.py.
+
+## v6.2.1 update (JAHA final submission archive, 2026-12-01)
+
+- Resolved the BBJ 32/28-SNP provenance conflict by adopting the reproducible 28-SNP chain derived from the current Nielsen 34-SNP reference instrument list: IVW OR 2.259 (1.084-4.709), P=0.030, Q=41.635, df=27, Q P=0.036; weighted median and weighted mode bootstrap results were regenerated with fixed seed 20260101.
+- Synchronized the 28-SNP numbers and reproducibility script into the manuscript, Table S2, Table S31 and MANIFEST; clarified the author-defined causal and consistency criteria, the exploratory colocalization framing, the tea MR-Egger intercept, Table 2 meta-analysis P value and several earlier word-count and figure-caption inconsistencies.
+- Recovered the final JAHA word counts (12,449 total; 243-word abstract; 174-word Clinical Perspective) and regenerated all hiding carriers: title page, STROBE-MR, Highlights, cover letter, table notes and DOCX metadata.
+- Regenerated Figure S1 pagination in Supplement.pdf so the caption and figure appear together; five source PNGs, Figure 2 and the Graphical Abstract were checked at their validated dimensions.
+- Candidate archive verification: 406 entries and 405 MANIFEST rows; independent Python and Node.js ZIP/CRC/SHA-256 checks; three full manuscript rounds (70 + Word-native/R/ZIP + 24 checks) with no blocking findings.
+- Complete final archive: `sweetened-beverages-af-mr-code-v6.2.1.zip`, attached to the v6.2.1 release; SHA-256 recorded in [`SHA256SUMS.txt`](SHA256SUMS.txt).
