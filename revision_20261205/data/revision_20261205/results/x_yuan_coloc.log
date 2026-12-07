@@ -1,0 +1,95 @@
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+=== Yuan 2025 colocalization, coffee intake vs AF ===
+
+## FTO  harmonised variants 1733
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.50e-46  1.47e-23  3.40e-25  3.23e-02  9.68e-01 
+[1] "PP abf for shared variant: 96.8%"
+  coloc.abf p12=1e-05    nsnp=1733  H1=0.0000 H3=0.0323 H4=0.9677
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.91e-46  2.85e-23  6.58e-25  6.25e-02  9.37e-01 
+[1] "PP abf for shared variant: 93.7%"
+  coloc.abf p12=5e-06    nsnp=1733  H1=0.0000 H3=0.0625 H4=0.9375
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.16e-45  1.14e-22  2.63e-24  2.50e-01  7.50e-01 
+[1] "PP abf for shared variant: 75%"
+  coloc.abf p12=1e-06    nsnp=1733  H1=0.0000 H3=0.2501 H4=0.7499
+running max iterations: 100
+HINT: For large R or large XtX, consider installing the Rfast package for better performance.
+	converged: TRUE
+running max iterations: 100
+HINT: For large R or large XtX, consider installing the Rfast package for better performance.
+	converged: TRUE
+  coloc.susie  nsnp=1195  H1=0.0000 H3=0.0716 H4=0.9284  hit1=rs1421085 hit2=rs55872725
+   coloc.susie  nsnp=1195  H1=0.0585 H3=0.9409 H4=0.0007  hit1=rs1421085 hit2=rs76764809
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.93e-46  1.61e-23  3.50e-25  2.82e-02  9.72e-01 
+[1] "PP abf for shared variant: 97.2%"
+  coloc.abf on the susie subset  nsnp=1195  H4=0.9718
+
+## CYP1A1_CYP1A2  harmonised variants 1046
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+2.95e-135  9.36e-01 1.12e-136  3.57e-02  2.86e-02 
+[1] "PP abf for shared variant: 2.86%"
+  coloc.abf p12=1e-05    nsnp=1046  H1=0.9357 H3=0.0357 H4=0.0286
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+2.99e-135  9.49e-01 1.14e-136  3.62e-02  1.45e-02 
+[1] "PP abf for shared variant: 1.45%"
+  coloc.abf p12=5e-06    nsnp=1046  H1=0.9493 H3=0.0362 H4=0.0145
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+3.03e-135  9.60e-01 1.15e-136  3.66e-02  2.94e-03 
+[1] "PP abf for shared variant: 0.294%"
+  coloc.abf p12=1e-06    nsnp=1046  H1=0.9604 H3=0.0366 H4=0.0029
+
+## AHR  harmonised variants 1699
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+2.57e-113  8.08e-01 5.84e-114  1.83e-01  8.68e-03 
+[1] "PP abf for shared variant: 0.868%"
+  coloc.abf p12=1e-05    nsnp=1699  H1=0.8079 H3=0.1834 H4=0.0087
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+2.58e-113  8.11e-01 5.87e-114  1.84e-01  4.36e-03 
+[1] "PP abf for shared variant: 0.436%"
+  coloc.abf p12=5e-06    nsnp=1699  H1=0.8114 H3=0.1842 H4=0.0044
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+2.59e-113  8.14e-01 5.89e-114  1.85e-01  8.75e-04 
+[1] "PP abf for shared variant: 0.0875%"
+  coloc.abf p12=1e-06    nsnp=1699  H1=0.8143 H3=0.1849 H4=0.0009
+Warning messages:
+1: In check_dataset(d = dataset2, 2) : minimum p value is: 0.001854
+If this is what you expected, this is not a problem.
+If this is not as small as you expected, please check you supplied var(beta) and not sd(beta) for the varbeta argument. If that's not the explanation, please check the 02_data vignette.
+2: In check_dataset(d = dataset2, 2) : minimum p value is: 0.001854
+If this is what you expected, this is not a problem.
+If this is not as small as you expected, please check you supplied var(beta) and not sd(beta) for the varbeta argument. If that's not the explanation, please check the 02_data vignette.
+3: In check_dataset(d = dataset2, 2) : minimum p value is: 0.001854
+If this is what you expected, this is not a problem.
+If this is not as small as you expected, please check you supplied var(beta) and not sd(beta) for the varbeta argument. If that's not the explanation, please check the 02_data vignette.
+4: In check_dataset(d = dataset2, 2) : minimum p value is: 1.9736e-05
+If this is what you expected, this is not a problem.
+If this is not as small as you expected, please check you supplied var(beta) and not sd(beta) for the varbeta argument. If that's not the explanation, please check the 02_data vignette.
+5: In check_dataset(d = dataset2, 2) : minimum p value is: 1.9736e-05
+If this is what you expected, this is not a problem.
+If this is not as small as you expected, please check you supplied var(beta) and not sd(beta) for the varbeta argument. If that's not the explanation, please check the 02_data vignette.
+6: In check_dataset(d = dataset2, 2) : minimum p value is: 1.9736e-05
+If this is what you expected, this is not a problem.
+If this is not as small as you expected, please check you supplied var(beta) and not sd(beta) for the varbeta argument. If that's not the explanation, please check the 02_data vignette.
+
+wrote C:/a3work/rev1206/x_yuan_coloc.tsv 
+            locus                   method   p12  nsnp  PP.H1  PP.H3  PP.H4
+           <char>                   <char> <num> <num>  <num>  <num>  <num>
+ 1:           FTO                coloc.abf 1e-05  1733 0.0000 0.0323 0.9677
+ 2:           FTO                coloc.abf 5e-06  1733 0.0000 0.0625 0.9375
+ 3:           FTO                coloc.abf 1e-06  1733 0.0000 0.2501 0.7499
+ 4:           FTO              coloc.susie    NA  1195 0.0000 0.0716 0.9284
+ 5:           FTO              coloc.susie    NA  1195 0.0585 0.9409 0.0007
+ 6:           FTO coloc.abf (susie subset) 1e-05  1195 0.0000 0.0282 0.9718
+ 7: CYP1A1_CYP1A2                coloc.abf 1e-05  1046 0.9357 0.0357 0.0286
+ 8: CYP1A1_CYP1A2                coloc.abf 5e-06  1046 0.9493 0.0362 0.0145
+ 9: CYP1A1_CYP1A2                coloc.abf 1e-06  1046 0.9604 0.0366 0.0029
+10:           AHR                coloc.abf 1e-05  1699 0.8079 0.1834 0.0087
+11:           AHR                coloc.abf 5e-06  1699 0.8114 0.1842 0.0044
+12:           AHR                coloc.abf 1e-06  1699 0.8143 0.1849 0.0009

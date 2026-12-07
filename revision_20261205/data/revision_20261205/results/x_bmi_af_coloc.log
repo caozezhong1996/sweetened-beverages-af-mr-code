@@ -1,0 +1,126 @@
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+
+## FTO  BMI variants in window: 899
+   lead rs1421085 BMI beta = -0.0778 (SE 0.0017)
+   Nielsen 2018: harmonised 469 variants
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+   0.0000    0.0423    0.0000    0.0666    0.8910 
+[1] "PP abf for shared variant: 89.1%"
+     abf p12=1e-05    H1=0.0423 H3=0.0666 H4=0.8911
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+   0.0000    0.0763    0.0000    0.1200    0.8040 
+[1] "PP abf for shared variant: 80.4%"
+     abf p12=5e-06    H1=0.0763 H3=0.1202 H4=0.8035
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+    0.000     0.214     0.000     0.337     0.450 
+[1] "PP abf for shared variant: 45%"
+     abf p12=1e-06    H1=0.2136 H3=0.3365 H4=0.4499
+   FinnGen R13: harmonised 464 variants
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.00e+00  3.67e-07  0.00e+00  1.38e-01  8.62e-01 
+[1] "PP abf for shared variant: 86.2%"
+     abf p12=1e-05    H1=0.0000 H3=0.1379 H4=0.8621
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.00e+00  6.45e-07  0.00e+00  2.42e-01  7.58e-01 
+[1] "PP abf for shared variant: 75.8%"
+     abf p12=5e-06    H1=0.0000 H3=0.2424 H4=0.7576
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.00e+00  1.64e-06  0.00e+00  6.15e-01  3.85e-01 
+[1] "PP abf for shared variant: 38.5%"
+     abf p12=1e-06    H1=0.0000 H3=0.6153 H4=0.3846
+   Yuan 2025: harmonised 874 variants
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.00e+00  9.85e-23  0.00e+00  8.16e-02  9.18e-01 
+[1] "PP abf for shared variant: 91.8%"
+     abf p12=1e-05    H1=0.0000 H3=0.0816 H4=0.9184
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.00e+00  1.82e-22  0.00e+00  1.51e-01  8.49e-01 
+[1] "PP abf for shared variant: 84.9%"
+     abf p12=5e-06    H1=0.0000 H3=0.1510 H4=0.8490
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.00e+00  5.68e-22  0.00e+00  4.71e-01  5.29e-01 
+[1] "PP abf for shared variant: 52.9%"
+     abf p12=1e-06    H1=0.0000 H3=0.4706 H4=0.5294
+
+## CYP1A1_CYP1A2  BMI variants in window: 535
+   lead rs2472297 BMI beta = 0.0122 (SE 0.0019)
+   Nielsen 2018: harmonised 198 variants
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.13e-05  9.88e-01  2.55e-08  2.21e-03  1.02e-02 
+[1] "PP abf for shared variant: 1.02%"
+     abf p12=1e-05    H1=0.9876 H3=0.0022 H4=0.0102
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.14e-05  9.93e-01  2.56e-08  2.22e-03  5.13e-03 
+[1] "PP abf for shared variant: 0.513%"
+     abf p12=5e-06    H1=0.9926 H3=0.0022 H4=0.0051
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.14e-05  9.97e-01  2.57e-08  2.23e-03  1.03e-03 
+[1] "PP abf for shared variant: 0.103%"
+     abf p12=1e-06    H1=0.9967 H3=0.0022 H4=0.0010
+
+## AHR  BMI variants in window: 1311
+   lead rs4410790 BMI beta = -0.0099 (SE 0.0018)
+   Nielsen 2018: harmonised 483 variants
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.021800  0.959000  0.000134  0.005880  0.013400 
+[1] "PP abf for shared variant: 1.34%"
+     abf p12=1e-05    H1=0.9588 H3=0.0059 H4=0.0134
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.022000  0.965000  0.000135  0.005920  0.006730 
+[1] "PP abf for shared variant: 0.673%"
+     abf p12=5e-06    H1=0.9652 H3=0.0059 H4=0.0067
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 0.022100  0.970000  0.000136  0.005950  0.001350 
+[1] "PP abf for shared variant: 0.135%"
+     abf p12=1e-06    H1=0.9705 H3=0.0059 H4=0.0014
+Warning messages:
+1: In check_dataset(d = dataset2, 2) : minimum p value is: 3.454e-06
+If this is what you expected, this is not a problem.
+If this is not as small as you expected, please check you supplied var(beta) and not sd(beta) for the varbeta argument. If that's not the explanation, please check the 02_data vignette.
+2: In check_dataset(d = dataset2, 2) : minimum p value is: 3.454e-06
+If this is what you expected, this is not a problem.
+If this is not as small as you expected, please check you supplied var(beta) and not sd(beta) for the varbeta argument. If that's not the explanation, please check the 02_data vignette.
+3: In check_dataset(d = dataset2, 2) : minimum p value is: 3.454e-06
+If this is what you expected, this is not a problem.
+If this is not as small as you expected, please check you supplied var(beta) and not sd(beta) for the varbeta argument. If that's not the explanation, please check the 02_data vignette.
+4: In check_dataset(d = dataset2, 2) : minimum p value is: 0.018363
+If this is what you expected, this is not a problem.
+If this is not as small as you expected, please check you supplied var(beta) and not sd(beta) for the varbeta argument. If that's not the explanation, please check the 02_data vignette.
+5: In check_dataset(d = dataset2, 2) : minimum p value is: 0.018363
+If this is what you expected, this is not a problem.
+If this is not as small as you expected, please check you supplied var(beta) and not sd(beta) for the varbeta argument. If that's not the explanation, please check the 02_data vignette.
+6: In check_dataset(d = dataset2, 2) : minimum p value is: 0.018363
+If this is what you expected, this is not a problem.
+If this is not as small as you expected, please check you supplied var(beta) and not sd(beta) for the varbeta argument. If that's not the explanation, please check the 02_data vignette.
+7: In check_dataset(d = dataset2, 2) : minimum p value is: 0.0040184
+If this is what you expected, this is not a problem.
+If this is not as small as you expected, please check you supplied var(beta) and not sd(beta) for the varbeta argument. If that's not the explanation, please check the 02_data vignette.
+8: In check_dataset(d = dataset2, 2) : minimum p value is: 0.0040184
+If this is what you expected, this is not a problem.
+If this is not as small as you expected, please check you supplied var(beta) and not sd(beta) for the varbeta argument. If that's not the explanation, please check the 02_data vignette.
+9: In check_dataset(d = dataset2, 2) : minimum p value is: 0.0040184
+If this is what you expected, this is not a problem.
+If this is not as small as you expected, please check you supplied var(beta) and not sd(beta) for the varbeta argument. If that's not the explanation, please check the 02_data vignette.
+
+wrote C:/a3work/rev1206/x_bmi_af_coloc.tsv 
+            locus      outcome    method   p12  nsnp  PP.H1  PP.H3  PP.H4
+           <char>       <char>    <char> <num> <num>  <num>  <num>  <num>
+ 1:           FTO Nielsen 2018 coloc.abf 1e-05   469 0.0423 0.0666 0.8911
+ 2:           FTO Nielsen 2018 coloc.abf 5e-06   469 0.0763 0.1202 0.8035
+ 3:           FTO Nielsen 2018 coloc.abf 1e-06   469 0.2136 0.3365 0.4499
+ 4:           FTO  FinnGen R13 coloc.abf 1e-05   464 0.0000 0.1379 0.8621
+ 5:           FTO  FinnGen R13 coloc.abf 5e-06   464 0.0000 0.2424 0.7576
+ 6:           FTO  FinnGen R13 coloc.abf 1e-06   464 0.0000 0.6153 0.3846
+ 7:           FTO    Yuan 2025 coloc.abf 1e-05   874 0.0000 0.0816 0.9184
+ 8:           FTO    Yuan 2025 coloc.abf 5e-06   874 0.0000 0.1510 0.8490
+ 9:           FTO    Yuan 2025 coloc.abf 1e-06   874 0.0000 0.4706 0.5294
+10: CYP1A1_CYP1A2 Nielsen 2018 coloc.abf 1e-05   198 0.9876 0.0022 0.0102
+11: CYP1A1_CYP1A2 Nielsen 2018 coloc.abf 5e-06   198 0.9926 0.0022 0.0051
+12: CYP1A1_CYP1A2 Nielsen 2018 coloc.abf 1e-06   198 0.9967 0.0022 0.0010
+13:           AHR Nielsen 2018 coloc.abf 1e-05   483 0.9588 0.0059 0.0134
+14:           AHR Nielsen 2018 coloc.abf 5e-06   483 0.9652 0.0059 0.0067
+15:           AHR Nielsen 2018 coloc.abf 1e-06   483 0.9705 0.0059 0.0014
