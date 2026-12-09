@@ -1,5 +1,38 @@
 # Release title
 
+v6.3.1 — Open-science-corrected JAHA submission archive
+
+# Tag
+
+v6.3.1
+
+# Release notes
+
+Open-science-corrected final pre-submission archive for the JAHA manuscript, released 9 December 2026. This release supersedes v6.3.
+
+This release includes:
+
+- The Data Availability Statement moved from Declarations to the beginning of Methods, in line with the AHA Journals Publishing Guide for Original Research.
+- A corrected availability claim: the complete reproducibility archive, including analysis code, harmonized per-variant data, result tables, submission documents and the MANIFEST, is the GitHub Release v6.3.1 asset. Zenodo provides the persistent source-code archive through concept DOI 10.5281/zenodo.22099675.
+- The corresponding author is named as responsible for maintaining the availability of the archived materials.
+- The title page, Methods, Cover Letter, Supplement and STROBE-MR were synchronized. The STROBE-MR abstract count was corrected from 245 to 244 words.
+- The Cover Letter discloses the public GitHub Release v6.3.1 archive under the journal's prior-publication policy and states that it is not peer reviewed.
+- Historical October 2026 exports under `data/derived/nmr/` are retained for provenance and now carry an explicit notice that they are not current submission files.
+- No statistical result, figure, table value, reference or scientific conclusion changed from v6.3.
+
+Final Word-native counts: 244-word abstract, 8,828 words from Introduction through Conclusions and 14,696 total words. Fresh Word renders contain 33 manuscript pages, 37 Supplement pages and a two-page Cover Letter; all 62 references are cited.
+
+The complete archive is attached as `sweetened-beverages-af-mr-code-v6.3.1.zip`: 444 entries, 443 MANIFEST rows and nine submission files. The submission files are byte-identical to the final audited submission package.
+
+Size: 27,636,890 bytes.
+SHA-256: `95be3b795686b66868eb1b680310a7256ce44a91d20b1bf59f73aaf3d3080eb9`.
+
+Concept DOI: https://doi.org/10.5281/zenodo.22099675
+
+---
+
+# Release title
+
 v6.3 — Revised JAHA submission with adiposity-linked locus analyses
 
 # Tag

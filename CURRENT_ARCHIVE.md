@@ -1,10 +1,10 @@
 # Current JAHA submission archive
 
-The complete final reviewed archive for the current manuscript is the v6.3 release asset:
+The complete final reviewed archive for the current manuscript is the v6.3.1 release asset:
 
-**`sweetened-beverages-af-mr-code-v6.3.zip`**
+**`sweetened-beverages-af-mr-code-v6.3.1.zip`**
 
-It is attached to the [v6.3 release](https://github.com/caozezhong1996/sweetened-beverages-af-mr-code/releases/tag/v6.3), not stored as a repository blob.
+It is attached to the [v6.3.1 release](https://github.com/caozezhong1996/sweetened-beverages-af-mr-code/releases/tag/v6.3.1), not stored as a repository blob.
 
 This archive contains:
 
@@ -14,17 +14,10 @@ This archive contains:
 - Main and supplementary figures, including the Graphical Abstract, with scripts for the regenerated Figure 1 and Graphical Abstract.
 - Result tables, verification outputs, README, CHANGELOG and MANIFEST.csv with file sizes and SHA-256 hashes.
 
-Version 6.3 supersedes v6.2.1. It reports the Yuan 2025 replication outcome under both
-fixed-effect and multiplicative random-effects IVW and explains the difference by
-between-instrument heterogeneity (I2 88.2%, standard-error inflation 2.91-fold) rather than
-measurement scale. It adds body-mass-index to atrial-fibrillation colocalization at the three
-coffee-instrument loci (Table S35), which shows that the variant shared by coffee intake and AF
-at FTO is the adiposity variant. Four supplement tables were promoted to the main text
-(Tables 4 to 7), Figure 2 was rebuilt with a numeric OR (95% CI) column, and the manuscript
-states that the author-defined consistency criteria have never been validated and that no
-correction was applied across the colocalization tests.
+Version 6.3.1 supersedes v6.3. It moves the Data Availability Statement to the beginning of Methods, as required by the AHA Journals Publishing Guide, and distinguishes the complete GitHub Release archive from the persistent Zenodo source-code archive. The corresponding author is named as responsible for maintaining availability. The STROBE-MR abstract count is corrected to 244 words.
 
-The submission documents cite the concept DOI 10.5281/zenodo.22099675, which always resolves to
-the latest version; the v6.3 version DOI is minted by Zenodo at publication.
+The scientific content of v6.3 is unchanged: the Yuan 2025 outcome is reported under fixed-effect and multiplicative random-effects IVW; BMI-AF colocalization at the coffee-instrument loci shows that the FTO variant shared by coffee intake and AF is the adiposity variant; and the manuscript does not claim that adiposity explains the entire coffee-AF signal.
 
-Revision-stage code and data are also stored in this repository under `revision_20261205/`.
+The submission documents cite the concept DOI 10.5281/zenodo.22099675. The complete reproducibility archive is the GitHub Release asset; Zenodo provides the persistent source-code archive and resolves to the latest archived version.
+
+The October 2026 exports under `data/derived/nmr/` are retained for provenance only and are explicitly marked as non-current. Revision-stage code and data are also stored in this repository under `revision_20261205/`.

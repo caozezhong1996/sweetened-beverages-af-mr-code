@@ -5,10 +5,10 @@
 ## Current JAHA submission archive
 
 The complete final, reviewed and three-round-verified archive for the current manuscript is attached to the
-[v6.3 release](https://github.com/caozezhong1996/sweetened-beverages-af-mr-code/releases/tag/v6.3)
-as `sweetened-beverages-af-mr-code-v6.3.zip`.
+[v6.3.1 release](https://github.com/caozezhong1996/sweetened-beverages-af-mr-code/releases/tag/v6.3.1)
+as `sweetened-beverages-af-mr-code-v6.3.1.zip`.
 See [`CURRENT_ARCHIVE.md`](CURRENT_ARCHIVE.md) for its contents and
-[`RELEASE_NOTES.md`](RELEASE_NOTES.md) for the v6.3 release summary.
+[`RELEASE_NOTES.md`](RELEASE_NOTES.md) for the v6.3.1 release summary.
 The archive contains current analysis code, harmonized per-variant data,
 submission files, figures, result tables and verification outputs.
 Its SHA256 checksum is recorded in [`SHA256SUMS.txt`](SHA256SUMS.txt).
