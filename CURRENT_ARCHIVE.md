@@ -10,8 +10,8 @@ This archive contains:
 
 - Current analysis, figure-generation and targeted-revision source code.
 - Harmonized per-variant data, including all seven Yuan exposure files.
-- Final JAHA manuscript, supplement, cover letter, highlights and complete Supplement PDF.
-- Main and supplementary figures, including the Graphical Abstract.
+- Final JAHA manuscript, supplement, cover letter and complete Supplement PDF. Highlights is not included because it is not a JAHA submission item.
+- Main and supplementary figures, including the Graphical Abstract, with scripts for the regenerated Figure 1 and Graphical Abstract.
 - Result tables, verification outputs, README, CHANGELOG and MANIFEST.csv with file sizes and SHA-256 hashes.
 
 Version 6.3 supersedes v6.2.1. It reports the Yuan 2025 replication outcome under both
