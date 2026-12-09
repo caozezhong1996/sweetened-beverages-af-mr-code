@@ -17,7 +17,7 @@ This release includes:
 - BMI-AF colocalization at the three coffee-instrument loci using Yengo et al. 2018 (GCST006900, GRCh37, about 700,000 European individuals). At CYP1A1-CYP1A2 and AHR, BMI-AF colocalization is absent (PP.H4 0.010 and 0.013). coloc.susie did not converge on the BMI-AF data and is not reported (Table S35).
 - Genome build asserted for every window-based operation: UK Biobank exposure files and Nielsen 2018 are GRCh37; FinnGen R13 and Yuan 2025 are GRCh38. Variant pairing and LD lookup use rs_id with strand-aware allele alignment.
 - Four supplement tables promoted to the main text: Table 4 (cohort-level sample-overlap map), Table 5 (Yuan 2025 all estimators), Table 6 (default-prior colocalization posteriors) and Table 7 (adiposity-locus sensitivity, coffee rows). Table 8 now separates the designated primary test, conditional analyses, post hoc analyses and multiplicity families. Supplement numbers S26 and S28 remain vacant because those tables moved to the main text.
-- Final review and structure closure: the named milk-tea framing was removed while the generalized component-proxy argument was retained; the remaining M5(a), M7, M9 and M10 gaps were closed; Statistical analysis was split into three subsections; STROBE-MR, the Supplement PDF and the cover letter were synchronized. The abstract uses "designated primary test" rather than contradicting the unregistered, retrospective analysis-plan description.
+- Final review and structure closure: the named milk-tea framing was removed while the generalized component-proxy argument was retained; the remaining M5(a), M7, M9 and M10 gaps were closed; Statistical analysis was split into three subsections; STROBE-MR, the Supplement PDF and the cover letter were synchronized. The cover letter now also discloses the public GitHub Release v6.3 archive under the journal's prior-publication policy. The abstract uses "designated primary test" rather than contradicting the unregistered, retrospective analysis-plan description.
 - Figure 2 rebuilt with a numeric OR (95% CI) column beside every estimate; all 51 printed estimates were verified against the tables. Figure 1 and the Graphical Abstract were regenerated for the final manuscript, and their generation scripts are archived. All five submission figures are RGB, 600 dpi and LZW-compressed TIFF.
 - The manuscript states that the author-defined consistency criteria have never been validated, that no correction was applied across the colocalization tests, and that the colocalization criterion is not met at FTO. All 62 references were verified against PubMed and, where PubMed does not index the journal, Crossref.
 
@@ -27,8 +27,8 @@ The BBJ result remains IVW OR 2.259 (95% CI 1.084-4.709), P=0.030, Cochran Q=41.
 
 The complete archive is attached as `sweetened-beverages-af-mr-code-v6.3.zip`: 441 entries, 440 MANIFEST rows and nine submission files. The submission files are byte-identical to the final audited submission package.
 
-Size: 27,614,180 bytes.
-SHA-256: `624b9af9633a69e0d8888f21ab4c5c1dce9dd105982940ed766e1feea934f156`.
+Size: 27,614,340 bytes.
+SHA-256: `1e46bb686983ab50510d8e7064f0c1205489b9de904bf05c8c2310cf17eb8ca2`.
 
 Concept DOI: https://doi.org/10.5281/zenodo.22099675
 
